@@ -1,0 +1,104 @@
+.terminal-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #1e1e1e;
+}
+
+.terminal-tabs {
+  display: flex;
+  align-items: center;
+  background-color: #252526;
+  border-bottom: 1px solid #3e3e42;
+  overflow-x: auto;
+  overflow-y: hidden;
+  height: 35px;
+  flex-shrink: 0;
+}
+
+.terminal-tabs::-webkit-scrollbar {
+  height: 3px;
+}
+
+.terminal-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background-color: #2d2d30;
+  color: #969696;
+  border-right: 1px solid #3e3e42;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s, color 0.2s;
+  white-space: nowrap;
+  font-size: 12px;
+  height: 100%;
+  position: relative;
+}
+
+.terminal-tab:hover {
+  background-color: #3e3e42;
+  color: #cccccc;
+}
+
+.terminal-tab.active {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.terminal-tab.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #007acc;
+}
+
+.terminal-tab-name {
+  font-family: 'Cascadia Code', monospace;
+}
+
+.terminal-tab-close {
+  background: none;
+  border: none;
+  color: #969696;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.terminal-tab-close:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.terminal-new-btn {
+  background: none;
+  border: none;
+  color: #cccccc;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0 12px;
+  height: 100%;
+  transition: background-color 0.2s;
+}
+
+.terminal-new-btn:hover {
+  background-color: #3e3e42;
+}
+
+.terminal-content {
+  flex: 1;
+  overflow: hidden;
+}

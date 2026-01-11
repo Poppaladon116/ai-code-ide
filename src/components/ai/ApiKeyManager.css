@@ -1,0 +1,88 @@
+.api-key-manager {
+  padding: 15px;
+  background-color: #252526;
+}
+
+.api-key-manager h3 {
+  font-size: 16px;
+  color: #cccccc;
+  margin-bottom: 15px;
+}
+
+.message {
+  padding: 10px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.message-success {
+  background-color: #1d5a1d;
+  color: #71f487;
+}
+
+.message-error {
+  background-color: #5a1d1d;
+  color: #f48771;
+}
+
+.key-section {
+  margin-bottom: 20px;
+}
+
+.key-section label {
+  display: block;
+  font-size: 13px;
+  color: #cccccc;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.key-input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.key-input-group input {
+  flex: 1;
+  background-color: #3e3e42;
+  color: #d4d4d4;
+  border: 1px solid #3e3e42;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.key-input-group input:focus {
+  border-color: #007acc;
+}
+
+.key-input-group button {
+  background-color: #0e639c;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.key-input-group button:hover:not(:disabled) {
+  background-color: #1177bb;
+}
+
+.key-input-group button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.help-text {
+  font-size: 11px;
+  color: #8e8e90;
+  margin-top: 5px;
+}

@@ -1,0 +1,148 @@
+/* Theme CSS Variables */
+
+:root[data-theme='dark'] {
+  /* Background colors */
+  --bg-primary: #1e1e1e;
+  --bg-secondary: #252526;
+  --bg-tertiary: #2d2d30;
+  --bg-hover: #2a2d2e;
+  --bg-active: #37373d;
+
+  /* Border colors */
+  --border-primary: #3e3e42;
+  --border-secondary: #454545;
+  --border-focus: #007acc;
+
+  /* Text colors */
+  --text-primary: #d4d4d4;
+  --text-secondary: #cccccc;
+  --text-tertiary: #858585;
+  --text-muted: #6a6a6a;
+  --text-white: #ffffff;
+
+  /* Accent colors */
+  --accent-primary: #007acc;
+  --accent-hover: #1c86d6;
+  --accent-active: #0062a3;
+
+  /* Status colors */
+  --success: #4ec9b0;
+  --error: #f48771;
+  --warning: #dcdcaa;
+  --info: #4fc1ff;
+
+  /* Monaco editor specific */
+  --editor-bg: #1e1e1e;
+  --editor-fg: #d4d4d4;
+  --editor-selection: #264f78;
+  --editor-line-highlight: #2a2d2e;
+
+  /* Terminal */
+  --terminal-bg: #1e1e1e;
+  --terminal-fg: #d4d4d4;
+  --terminal-selection: #264f78;
+
+  /* Scrollbar */
+  --scrollbar-track: #1e1e1e;
+  --scrollbar-thumb: #424242;
+  --scrollbar-thumb-hover: #4e4e4e;
+}
+
+:root[data-theme='light'] {
+  /* Background colors */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f3f3f3;
+  --bg-tertiary: #e8e8e8;
+  --bg-hover: #e5e5e5;
+  --bg-active: #d6d6d6;
+
+  /* Border colors */
+  --border-primary: #d4d4d4;
+  --border-secondary: #cccccc;
+  --border-focus: #007acc;
+
+  /* Text colors */
+  --text-primary: #1e1e1e;
+  --text-secondary: #2d2d30;
+  --text-tertiary: #616161;
+  --text-muted: #8e8e8e;
+  --text-white: #ffffff;
+
+  /* Accent colors */
+  --accent-primary: #007acc;
+  --accent-hover: #005a9e;
+  --accent-active: #004578;
+
+  /* Status colors */
+  --success: #107c10;
+  --error: #e81123;
+  --warning: #ff8c00;
+  --info: #0078d4;
+
+  /* Monaco editor specific */
+  --editor-bg: #ffffff;
+  --editor-fg: #1e1e1e;
+  --editor-selection: #add6ff;
+  --editor-line-highlight: #f3f3f3;
+
+  /* Terminal */
+  --terminal-bg: #ffffff;
+  --terminal-fg: #1e1e1e;
+  --terminal-selection: #add6ff;
+
+  /* Scrollbar */
+  --scrollbar-track: #f3f3f3;
+  --scrollbar-thumb: #c4c4c4;
+  --scrollbar-thumb-hover: #a6a6a6;
+}
+
+/* Apply theme to body */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Global scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--editor-selection);
+  color: var(--text-primary);
+}
+
+/* Focus outline */
+*:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
+
+/* Disable transitions on Monaco editor to prevent flickering */
+.monaco-editor,
+.monaco-editor * {
+  transition: none !important;
+}

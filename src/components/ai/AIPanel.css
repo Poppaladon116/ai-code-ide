@@ -1,0 +1,126 @@
+.ai-panel-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #252526;
+  padding: 10px;
+}
+
+.ai-panel-container h3 {
+  font-size: 13px;
+  color: #cccccc;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.messages-container {
+  flex: 1;
+  overflow-y: auto;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #1e1e1e;
+  border-radius: 4px;
+}
+
+.message {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.message-user {
+  background-color: #0e639c;
+}
+
+.message-assistant {
+  background-color: #2d2d30;
+}
+
+.message-role {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8e8e90;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.message-content {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d4d4d4;
+  word-wrap: break-word;
+}
+
+.message-content p {
+  margin: 5px 0;
+  white-space: pre-wrap;
+}
+
+.placeholder {
+  text-align: center;
+  color: #8e8e90;
+  padding: 40px 20px;
+}
+
+.placeholder p {
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.error-message {
+  background-color: #5a1d1d;
+  color: #f48771;
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.prompt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.prompt-form textarea {
+  background-color: #3e3e42;
+  color: #d4d4d4;
+  border: 1px solid #3e3e42;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  resize: none;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.prompt-form textarea:focus {
+  border-color: #007acc;
+}
+
+.prompt-form textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.prompt-form button {
+  background-color: #0e639c;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.prompt-form button:hover:not(:disabled) {
+  background-color: #1177bb;
+}
+
+.prompt-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

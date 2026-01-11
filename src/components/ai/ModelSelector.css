@@ -1,0 +1,42 @@
+.model-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  background-color: #2d2d30;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.selector-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.selector-group label {
+  font-size: 12px;
+  color: #cccccc;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.selector-group select {
+  background-color: #3e3e42;
+  color: #cccccc;
+  border: 1px solid #3e3e42;
+  padding: 6px 8px;
+  border-radius: 3px;
+  font-size: 13px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.selector-group select:hover {
+  border-color: #007acc;
+}
+
+.selector-group select:focus {
+  border-color: #007acc;
+}
